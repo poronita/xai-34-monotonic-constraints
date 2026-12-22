@@ -1,0 +1,12 @@
+[
+  {
+    "model": "free",
+    "test_mse": 2.9455,
+    "downward_steps": 0.1919
+  },
+  {
+    "model": "monotonic in x0",
+    "test_mse": 2.7682,
+    "downward_steps": 0.0
+  }
+]
